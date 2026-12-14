@@ -4,7 +4,7 @@
 @import "lenis/dist/lenis.css";
 
 @theme inline {
-  --font-sans: var(--font-asap-sharp);
+  --font-sans: var(--font-asap);
   --font-heading: var(--font-humane);
   --color-background: #ffffff;
   --color-foreground: #171922;
@@ -42,4 +42,14 @@
     opacity: 0;
     transform: scale(4);
   }
+}
+
+/* Vietnamese headings: Anton, with room for stacked diacritics. */
+html[lang="vi"] {
+  --font-humane: var(--font-anton);
+}
+
+html[lang="vi"] .font-heading {
+  font-synthesis: none;
+  line-height: 1.2;
 }
