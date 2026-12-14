@@ -9,9 +9,9 @@ export const translations = {
     },
     about: {
       title: "About",
-      subtitle: "Creative Developer & Builder",
-      p1: "I build digital experiences that bring design and technology together. Thoughtful interfaces, expressive motion, and the small details that make a website feel alive.",
-      p2: "Based in Hanoi, I enjoy turning ideas into things people can explore and use. From the first sketch to the final interaction, I approach every project with curiosity and care.",
+      subtitle: "Software Developer & Builder",
+      p1: "I build software that people actually use: an e-learning platform, VR training simulations and games.",
+      p2: "I study Information Technology at Hanoi University of Science and Technology (Vietnam–France Program) and do research and development at BKVerse Lab. I like understanding how things work, from the interface down to the server it runs on.",
       meta_role: "Role",
       meta_role_val: "Developer / Creator",
       meta_focus: "Focus",
@@ -39,9 +39,9 @@ export const translations = {
     services: {
       heading: "Expertise & Skills",
       items: [
+        { title: "Web & Backend", desc: "TypeScript · Next.js · React · Go · PostgreSQL · MongoDB · Redis" },
+        { title: "Infrastructure", desc: "Docker · Kubernetes (K3s) · Linux · Cloudflare" },
         { title: "Game Development", desc: "Unity 2D/3D · C# · Procedural Generation · Mechanics & Physics" },
-        { title: "Web Engineering", desc: "Next.js · React · TypeScript · Tailwind CSS · Performance & SEO" },
-        { title: "Creative Motion", desc: "GSAP · Lenis · Interactive UI · Modern Animation & Micro-interactions" },
         { title: "Multiplayer & XR", desc: "Netcode for GameObjects · VR (Meta Quest) · Realtime networking" },
       ],
     },
@@ -64,9 +64,9 @@ export const translations = {
     },
     about: {
       title: "Giới thiệu",
-      subtitle: "Lập trình viên sáng tạo",
-      p1: "Tôi xây dựng các trải nghiệm kỹ thuật số kết hợp giữa thiết kế và công nghệ. Giao diện trực quan, chuyển động tinh tế và những chi tiết nhỏ giúp trang web thực sự sống động.",
-      p2: "Sinh sống tại Hà Nội, tôi đam mê biến các ý tưởng thành những sản phẩm người dùng có thể tương tác và trải nghiệm. Từ bản phác thảo đầu tiên đến từng tương tác cuối cùng, tôi luôn tỉ mỉ và tận tâm trong từng dự án.",
+      subtitle: "Lập trình viên phần mềm",
+      p1: "Tôi xây dựng những phần mềm có người dùng thật: nền tảng học trực tuyến, các mô phỏng huấn luyện VR và game.",
+      p2: "Tôi học Công nghệ thông tin (chương trình Việt–Pháp) tại Đại học Bách khoa Hà Nội và làm nghiên cứu phát triển tại BKVerse Lab. Tôi thích hiểu rõ mọi thứ vận hành ra sao, từ giao diện đến máy chủ phía sau.",
       meta_role: "Vai trò",
       meta_role_val: "Lập trình viên / Sáng tạo",
       meta_focus: "Trọng tâm",
@@ -94,9 +94,9 @@ export const translations = {
     services: {
       heading: "Kỹ Năng & Lĩnh Vực",
       items: [
+        { title: "Web & Backend", desc: "TypeScript · Next.js · React · Go · PostgreSQL · MongoDB · Redis" },
+        { title: "Hạ tầng", desc: "Docker · Kubernetes (K3s) · Linux · Cloudflare" },
         { title: "Phát triển Game", desc: "Unity 2D/3D · C# · Sinh thế giới thủ tục · Cơ chế & Vật lý gameplay" },
-        { title: "Kỹ thuật Web", desc: "Next.js · React · TypeScript · Tailwind CSS · Tối ưu hiệu năng & SEO" },
-        { title: "Hiệu ứng & Motion", desc: "GSAP · Lenis · Giao diện tương tác · Animation & Vi tương tác hiện đại" },
         { title: "Multiplayer & XR", desc: "Netcode for GameObjects · Thực tế ảo VR (Meta Quest) · Mạng thời gian thực" },
       ],
     },

@@ -166,7 +166,7 @@ export function Hero() {
       <HeroLoader loaderRef={loaderRef} counterRef={counterRef} />
 
       <h1 id="hero-title" className="sr-only">
-        Le Van Thanh An — Creative Developer
+        Le Van Thanh An — Software Developer
       </h1>
 
       <HeroMarquee />

@@ -3,7 +3,7 @@ export const siteUrl = "https://thanhanlv.cloud"
 export const portfolio = {
   name: "Le Van Thanh An",
   nameVi: "Lê Văn Thành An",
-  jobTitle: "Creative Developer",
+  jobTitle: "Software Developer",
   email: "thanhanlevan@gmail.com",
   location: "Hanoi, Vietnam",
   socials: {

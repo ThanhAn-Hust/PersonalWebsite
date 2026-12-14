@@ -17,52 +17,35 @@ export type ProjectData = {
 
 export const projectData: ProjectData[] = [
   {
-    id: 1,
-    slug: "personal-blog",
-    year: "2024 - Present",
-    role: { en: "Author & Creator", vi: "Tác giả & Sáng tạo" },
-    status: { en: "Active", vi: "Đang hoạt động" },
-    title: { en: "Personal Blog", vi: "Blog Cá Nhân" },
-    description: {
-      en: "Personal website and publication where I share insights, thoughts, and technical stories.",
-      vi: "Trang web cá nhân nơi tôi chia sẻ suy nghĩ, câu chuyện và trải nghiệm của bản thân.",
-    },
-    image_url: "/images/projects/blog.jpg",
-    website_url: "https://cachiuusaa.substack.com/profile",
-  },
-  {
-    id: 2,
-    slug: "the-last-gatekeeper",
-    year: "2026",
-    role: { en: "Solo Game Developer", vi: "Nhà phát triển game độc lập" },
-    status: { en: "Released", vi: "Đã phát hành" },
-    title: {
-      en: "The Last Gatekeeper",
-      vi: "The Last Gatekeeper (Người Gác Cổng Cuối Cùng)",
-    },
-    description: {
-      en: "A 2D top-down action RPG featuring a 15-hour time loop mechanic. Character progression is driven by knowledge and memory across loops rather than stat scaling.",
-      vi: "Game nhập vai hành động 2D với cơ chế vòng lặp thời gian 15 giờ độc đáo. Sức mạnh đến từ tri thức và ký ức qua từng vòng lặp thay vì tăng chỉ số nhân vật.",
-    },
-    image_url: "/images/projects/TheLastGatekeeper.png",
-    tech: ["Unity 6 (URP 2D)", "C#", "Pixel Art", "Procedural World"],
-    play_web_url: "https://tlg.thanhanlv.cloud",
-  },
-  {
     id: 3,
     slug: "selfmooc",
-    year: "2025",
-    role: { en: "Fullstack Developer", vi: "Lập trình viên Fullstack" },
+    year: "2026 - Present",
+    role: { en: "Lead Developer", vi: "Lập trình viên chính" },
     status: { en: "Live", vi: "Đang hoạt động" },
     title: { en: "SelfMOOC", vi: "SelfMOOC" },
     description: {
-      en: "A modern MOOC platform empowering students to learn, track progress, and excel online.",
-      vi: "Hệ thống MOOC hiện đại giúp học sinh sinh viên học tập trực tuyến và theo dõi tiến độ.",
+      en: "An e-learning platform for teachers, students and parents: classes, materials, attendance, assignments and grading, with server-enforced exams.",
+      vi: "Nền tảng học trực tuyến cho giáo viên, học sinh và phụ huynh: lớp học, tài liệu, điểm danh, bài tập và chấm điểm, thi có giám sát phía máy chủ.",
     },
     image_url: "/images/projects/selfmooc.jpg",
     tech: ["Next.js", "TypeScript", "MongoDB", "PostgreSQL"],
     website_url: "https://lms.thanhanlv.cloud/login",
     github_url: "https://github.com/ThanhAn-Hust/SelfMOOC.git",
+  },
+  {
+    id: 8,
+    slug: "escapefire",
+    year: "2026",
+    role: { en: "Solo Developer", vi: "Phát triển độc lập" },
+    status: { en: "Prototype", vi: "Bản thử nghiệm" },
+    title: { en: "EscapeFire VR", vi: "EscapeFire VR" },
+    description: {
+      en: "A VR evacuation drill teaching 12 fire-safety rules, with a local-LLM director that adapts each session and an offline fallback.",
+      vi: "Diễn tập thoát hiểm bằng VR với 12 quy tắc an toàn cháy, có AI điều phối chạy LLM cục bộ để điều chỉnh từng buổi tập và vẫn chạy được khi mất kết nối.",
+    },
+    image_url: "/images/projects/escapefire.jpg",
+    tech: ["Unity 6", "C#", "Meta Quest 2", "Local LLM"],
+    vr_support_type: "Meta Quest 2",
   },
   {
     id: 4,
@@ -82,6 +65,24 @@ export const projectData: ProjectData[] = [
     tech: ["Unity", "C#", "Netcode for GameObjects", "XR Interaction Toolkit"],
     vr_support_type: "Meta Quest 2, 3",
     github_url: "https://github.com/ThanhAn-Hust/MultiplayerFramework4VR.git",
+  },
+  {
+    id: 2,
+    slug: "the-last-gatekeeper",
+    year: "2026",
+    role: { en: "Solo Game Developer", vi: "Nhà phát triển game độc lập" },
+    status: { en: "Released", vi: "Đã phát hành" },
+    title: {
+      en: "The Last Gatekeeper",
+      vi: "The Last Gatekeeper (Người Gác Cổng Cuối Cùng)",
+    },
+    description: {
+      en: "A 2D top-down action RPG featuring a 15-hour time loop mechanic. Character progression is driven by knowledge and memory across loops rather than stat scaling.",
+      vi: "Game nhập vai hành động 2D với cơ chế vòng lặp thời gian 15 giờ độc đáo. Sức mạnh đến từ tri thức và ký ức qua từng vòng lặp thay vì tăng chỉ số nhân vật.",
+    },
+    image_url: "/images/projects/TheLastGatekeeper.png",
+    tech: ["Unity 6 (URP 2D)", "C#", "Pixel Art", "Procedural World"],
+    play_web_url: "https://tlg.thanhanlv.cloud",
   },
   {
     id: 5,
@@ -114,6 +115,20 @@ export const projectData: ProjectData[] = [
     tech: ["Unity", "C#"],
     unity_play_url: "https://play.unity.com/en/games/ae805ebe-0f43-4f8b-ba08-a54675e56dbf/flight-and-meteor",
     github_url: "https://github.com/ThanhAn-Hust/Flight-n-Meteor.git",
+  },
+  {
+    id: 1,
+    slug: "personal-blog",
+    year: "2024 - Present",
+    role: { en: "Author & Creator", vi: "Tác giả & Sáng tạo" },
+    status: { en: "Active", vi: "Đang hoạt động" },
+    title: { en: "Personal Blog", vi: "Blog Cá Nhân" },
+    description: {
+      en: "Personal website and publication where I share insights, thoughts, and technical stories.",
+      vi: "Trang web cá nhân nơi tôi chia sẻ suy nghĩ, câu chuyện và trải nghiệm của bản thân.",
+    },
+    image_url: "/images/projects/blog.jpg",
+    website_url: "https://cachiuusaa.substack.com/profile",
   },
 ]
 

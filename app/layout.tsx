@@ -24,7 +24,7 @@ const humane = localFont({
 
 const siteTitle = `${portfolio.nameVi} (${portfolio.name}) — ${portfolio.jobTitle}`
 const siteDescription =
-  "Portfolio của Lê Văn Thành An (Le Van Thanh An) — Creative Developer tại Hà Nội. Web, game Unity, VR và trải nghiệm số tương tác. Design, development, and digital experiences."
+  "Portfolio của Lê Văn Thành An (Le Van Thanh An) — Software Developer tại Hà Nội. Web, backend, game Unity và VR. Web, backend, and interactive software."
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     "Le Van Thanh An",
     "Thành An",
     "Thanh An",
-    "Creative Developer",
+    "Software Developer",
     "Web Developer Hà Nội",
     "Unity Game Developer",
     "Portfolio",
