@@ -1,6 +1,7 @@
 import { About } from "@/components/sections/about"
 import { Projects } from "@/components/sections/project"
 import { Services } from "@/components/sections/services"
+import { Press } from "@/components/sections/press"
 import { Footer } from "@/components/sections/footer"
 
 export default function Page() {
@@ -12,6 +13,7 @@ export default function Page() {
         </h1>
         <About />
         <Projects />
+        <Press />
         <Services />
       </main>
       <Footer />

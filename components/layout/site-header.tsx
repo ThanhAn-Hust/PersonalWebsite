@@ -1,12 +1,22 @@
 "use client"
 
 import { usePathname } from "next/navigation"
+import { useEffect, useState } from "react"
 import { TransitionLink } from "@/components/motion/page-transition"
 import { useLanguage } from "@/contexts/language-context"
 
 export function SiteHeader() {
   const pathname = usePathname()
   const { language, setLanguage, t } = useLanguage()
+
+  const [scrolled, setScrolled] = useState(false)
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 80)
+    onScroll()
+    window.addEventListener("scroll", onScroll, { passive: true })
+    return () => window.removeEventListener("scroll", onScroll)
+  }, [pathname])
 
   const navigation = [
     { href: "#about", label: t.nav.about },
@@ -15,7 +25,13 @@ export function SiteHeader() {
   ]
 
   return (
-    <header className="pointer-events-none fixed top-0 left-0 z-40 flex w-full items-start justify-between px-4 pt-4 sm:px-6 sm:pt-6 md:px-[2.4rem] md:pt-8 text-white mix-blend-difference">
+    <header
+      className={`fixed top-0 left-0 z-40 flex w-full justify-between px-4 sm:px-6 md:px-[2.4rem] transition-[padding,background-color] duration-300 motion-reduce:transition-none ${
+        scrolled
+          ? "items-center border-b border-border bg-background/95 py-3 text-foreground backdrop-blur-sm"
+          : "pointer-events-none items-start pt-4 sm:pt-6 md:pt-8 text-white mix-blend-difference"
+      }`}
+    >
       <TransitionLink
         href={pathname === "/" ? "#top" : "/"}
         aria-label="Le Van Thanh An — home"
@@ -28,7 +44,7 @@ export function SiteHeader() {
         </span>
       </TransitionLink>
 
-      <div className="pointer-events-auto flex items-center gap-2 sm:gap-4 md:gap-[2rem] pt-1 sm:pt-2 md:pt-[2.4rem]">
+      <div className={`pointer-events-auto flex items-center gap-2 sm:gap-4 md:gap-[2rem] ${scrolled ? "" : "pt-1 sm:pt-2 md:pt-[2.4rem]"}`}>
         <nav
           aria-label="Primary navigation"
           className="flex items-center gap-2 sm:gap-3 md:gap-[1.3rem] text-xs sm:text-sm md:text-[0.95rem] font-[320]"
