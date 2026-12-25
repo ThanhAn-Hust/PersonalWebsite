@@ -17,6 +17,21 @@ export type ProjectData = {
 
 export const projectData: ProjectData[] = [
   {
+    id: 9,
+    slug: "dem-trong-nha",
+    year: "2026",
+    role: { en: "Solo Game Developer", vi: "Nhà phát triển game độc lập" },
+    status: { en: "Released", vi: "Đã phát hành" },
+    title: { en: "Đêm Trông Nhà", vi: "Đêm Trông Nhà" },
+    description: {
+      en: "A first-person horror game set on a rainy night in Da Lat, where you house-sit an old home at the end of an alley. For Windows, in Vietnamese, with PS5 controller support.",
+      vi: "Game kinh dị góc nhìn thứ nhất: một đêm mưa ở Đà Lạt, bạn trông giúp căn nhà cũ cuối hẻm. Chơi trên Windows, hỗ trợ tay cầm PS5.",
+    },
+    image_url: "/images/projects/dem-trong-nha.jpg",
+    tech: ["Godot 4", "GDScript", "Windows", "DualSense"],
+    website_url: "https://dem-trong-nha.vercel.app",
+  },
+  {
     id: 3,
     slug: "selfmooc",
     year: "2026 - Present",
