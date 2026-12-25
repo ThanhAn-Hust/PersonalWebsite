@@ -3,17 +3,19 @@ import Image from "next/image"
 export function HeroPortrait() {
   return (
     <div
-      className="absolute top-[var(--hero-portrait-top)] left-1/2 z-20 h-[var(--hero-portrait-height)] w-[var(--hero-portrait-width)] -translate-x-1/2 overflow-hidden bg-[#d7d7d4] [will-change:clip-path]"
-      data-intro-portrait
+      data-parallax
+      className="absolute top-1/2 left-1/2 z-20 aspect-[2/3] w-[min(72vw,38svh,26rem)] -translate-x-1/2 -translate-y-1/2"
     >
-      <Image
-        src="/images/luca-doncic.jpeg"
-        alt="Luka Doncic seated courtside"
-        fill
-        priority
-        sizes="370px"
-        className="object-cover object-center"
-      />
+      <div data-intro-portrait className="relative size-full overflow-hidden bg-primary/10 shadow-2xl">
+        <Image
+          src="/images/portrait.jpg"
+          alt="Lê Văn Thành An tại Hội nghị AOTULE 2026, Bangkok"
+          fill
+          preload
+          sizes="(max-width: 768px) 72vw, 416px"
+          className="object-cover"
+        />
+      </div>
     </div>
   )
 }

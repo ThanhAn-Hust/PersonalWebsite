@@ -1,3 +1,4 @@
+import { Hero } from "@/components/sections/hero"
 import { About } from "@/components/sections/about"
 import { Projects } from "@/components/sections/project"
 import { Services } from "@/components/sections/services"
@@ -8,9 +9,7 @@ export default function Page() {
   return (
     <>
       <main id="top" tabIndex={-1} className="outline-none">
-        <h1 className="sr-only">
-          Lê Văn Thành An (Le Van Thanh An) — Software Developer, Hà Nội
-        </h1>
+        <Hero />
         <About />
         <Projects />
         <Press />

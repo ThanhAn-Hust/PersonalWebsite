@@ -23,8 +23,7 @@ export function Reveal({ children, className = "" }: { children: ReactNode; clas
         scrollTrigger: {
           trigger: ref.current,
           start: "top 92%",
-          end: "bottom top",
-          toggleActions: "play reverse play reverse",
+          toggleActions: "play none none reverse",
         },
       })
     })

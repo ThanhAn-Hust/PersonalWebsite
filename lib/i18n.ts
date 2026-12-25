@@ -2,6 +2,11 @@ export type Language = "en" | "vi"
 
 export const translations = {
   en: {
+    hero: {
+      words: ["Thanh An", "Developer", "Web · Game · VR"],
+      based: "Based in Hanoi",
+      status: "Open to work",
+    },
     nav: {
       about: "About",
       projects: "Projects",
@@ -57,6 +62,11 @@ export const translations = {
     },
   },
   vi: {
+    hero: {
+      words: ["Thành An", "Lập trình viên", "Web · Game · VR"],
+      based: "Hà Nội",
+      status: "Sẵn sàng hợp tác",
+    },
     nav: {
       about: "Giới thiệu",
       projects: "Dự án",

@@ -45,6 +45,11 @@
 }
 
 /* Vietnamese headings: Anton, with room for stacked diacritics. */
+/* Anton is much wider than Humane, so the hero words shrink in Vietnamese. */
+html[lang="vi"] [data-hero-marquee] {
+  --marquee-size: clamp(3rem, min(15vw, 13svh), 11rem) !important;
+}
+
 html[lang="vi"] {
   --font-humane: var(--font-anton);
 }
